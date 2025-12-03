@@ -1,0 +1,173 @@
+/* ================================
+   PRODUTOS – ESTILO PADRÃO MEDOBRAS
+   ================================ */
+
+/* CONTAINER PRINCIPAL */
+.page-container {
+  padding: 30px;
+  width: 100%;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+/* BOTÃO PRINCIPAL */
+.btn-primary {
+  background-color: #0066cc;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #0055aa;
+}
+
+/* LISTA */
+.list-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* TABELA */
+.list-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.list-table th {
+  background: #f0f4ff;
+  padding: 12px;
+  text-align: left;
+  color: #003366;
+  font-size: 15px;
+}
+
+.list-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+}
+
+/* BOTÕES DE AÇÃO */
+.acoes {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-edit {
+  background: #1697d5;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-edit:hover {
+  background: #0e6fa1;
+}
+
+.btn-delete {
+  background: #d9534f;
+  border: none;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-delete:hover {
+  background: #b52b27;
+}
+
+/* -----------------------
+   FORMULÁRIO (NOVO/EDITAR)
+   ----------------------- */
+
+.form-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.form-card {
+  width: 450px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-card h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+}
+
+/* CAMPOS */
+.form-card label {
+  font-weight: bold;
+  color: #003366;
+  margin-top: 15px;
+  display: block;
+}
+
+.form-card input,
+.form-card textarea,
+.form-card select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+
+/* BOTÃO SALVAR */
+.btn-salvar {
+  width: 100%;
+  padding: 12px;
+  background: #0066cc;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.btn-salvar:hover {
+  background: #004c99;
+}
+
+/* -----------------------
+   MENSAGENS
+   ----------------------- */
+.erro-msg {
+  background: #ffe6e6;
+  color: #cc0000;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  border: 1px solid #ffcccc;
+  text-align: center;
+}

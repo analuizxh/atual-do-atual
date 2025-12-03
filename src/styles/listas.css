@@ -1,0 +1,123 @@
+/* =====================================
+   LISTAS — ESTILO PADRÃO MEDOBRAS
+   ===================================== */
+
+.page-container {
+  padding: 30px;
+  width: 100%;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+/* BOTÃO ADICIONAR */
+.btn-add {
+  background-color: #0066cc;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.2s;
+  margin-bottom: 20px;
+}
+
+.btn-add:hover {
+  background-color: #005bb5;
+}
+
+/* CONTAINER DA LISTA */
+.list-container {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* TABELA */
+.list-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.list-table th {
+  background: #f0f4ff;
+  padding: 12px;
+  text-align: left;
+  color: #003366;
+}
+
+.list-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+/* AÇÕES */
+.acoes {
+  display: flex;
+  gap: 8px;
+}
+
+/* EDITAR */
+.btn-edit {
+  background: #1697d5;
+  border: none;
+  padding: 7px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-edit:hover {
+  background: #0f6ea2;
+}
+
+/* EXCLUIR */
+.btn-delete {
+  background: #d9534f;
+  border: none;
+  padding: 7px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.btn-delete:hover {
+  background: #b7322c;
+}
+
+/* TEXTO QUANDO LISTA ESTÁ VAZIA */
+.empty-text {
+  text-align: center;
+  padding: 25px 0;
+  color: #666;
+  font-size: 16px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 700px) {
+  .list-table th,
+  .list-table td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}

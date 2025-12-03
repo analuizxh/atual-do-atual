@@ -1,0 +1,30 @@
+.top-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.filtros {
+  display: flex;
+  gap: 10px;
+}
+
+.filtro-btn {
+  background: #dfe7f2;
+  color: #2b4c7e;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid #2b4c7e;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.filtro-btn:hover {
+  background: #c7d8f1;
+}
+
+.filtro-btn.ativo {
+  background: #2b4c7e;
+  color: white;
+}

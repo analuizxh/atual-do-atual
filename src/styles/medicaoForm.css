@@ -1,0 +1,53 @@
+.medicao-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.medicao-card {
+  background: #fff;
+  width: 450px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 16px rgba(0,0,0,0.12);
+}
+
+.medicao-card h2 {
+  text-align: center;
+  color: #2b4c7e;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+  color: #2b4c7e;
+}
+
+select, input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+.btn-salvar {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #2b4c7e;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-salvar:hover {
+  background: #1f3a5f;
+}
